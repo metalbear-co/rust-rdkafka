@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+* Bump librdkafka to v2.15.0.
+* Add the `RDKafkaErrorCode` variants that librdkafka added since v2.10.0:
+  `InconsistentTopicId`, `MismatchedEndpointType`,
+  `UnsupportedEndpointType`, `UnknownControllerId`, `InvalidRegistration`,
+  `TransactionAbortable`, `InvalidRecordState`, `ShareSessionNotFound`,
+  `InvalidShareSessionEpoch`, `FencedStateEpoch`, `InvalidVoterKey`,
+  `DuplicateVoter`, `VoterNotFound`, `InvalidRegularExpression`,
+  `StreamsInvalidTopology`, `StreamsInvalidTopologyEpoch`,
+  `StreamsTopologyFenced`, and `ShareSessionLimitReached`.
+
 ## v4.9.0+2.10.0
 * Add cargo enforcement of MSRV of 1.74.
 * Bump librdkafka to v2.10.0.

@@ -4,7 +4,7 @@ See also the [rdkafka-sys changelog](rdkafka-sys/changelog.md).
 
 ## Unreleased
 
-None
+* Update bundled librdkafka to 2.15.0.
 
 ## 0.38.0 (2025-07-05)
 
